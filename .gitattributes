@@ -1,0 +1,27 @@
+# Нормализация переводов строк. Убирает варнинги "LF will be replaced by CRLF".
+# Текстовые файлы хранятся в репозитории с LF; авто-определение текст/бинарь.
+* text=auto eol=lf
+
+# Явно текстовые форматы проекта -> всегда LF
+*.py     text eol=lf
+*.pyi    text eol=lf
+*.md     text eol=lf
+*.txt    text eol=lf
+*.yaml   text eol=lf
+*.yml    text eol=lf
+*.toml   text eol=lf
+*.json   text eol=lf
+*.cfg    text eol=lf
+*.ini    text eol=lf
+.env*    text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+
+# Бинарные форматы -> не трогать
+*.parquet binary
+*.feather binary
+*.arrow   binary
+*.png     binary
+*.jpg     binary
+*.gif     binary
+*.ico     binary
