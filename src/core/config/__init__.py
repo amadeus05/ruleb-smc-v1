@@ -1,5 +1,5 @@
 """Конфигурация приложения."""
 
-from .config import AppConfig, BacktestConfig, DataConfig, DetectorConfig
+from .config import AppConfig, DataConfig
 
-__all__ = ["AppConfig", "BacktestConfig", "DataConfig", "DetectorConfig"]
+__all__ = ["AppConfig", "DataConfig"]
